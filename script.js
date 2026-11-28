@@ -103,6 +103,6 @@ async function deletarItem(id) {
     if (resposta.ok) {
         carregarItens();
     }else {
-        alert("Erro ao excluir item")
+        alert("Erro ao excluir item.")
     }
 }
